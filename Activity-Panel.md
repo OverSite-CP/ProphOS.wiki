@@ -31,7 +31,7 @@ Predecessors and successors as two tables, like the main grid:
 - Default columns: Activity ID, Activity Name, Type (a drop-down in the cell), Lag (type in the
   cell), Driving (◆), relationship free float and the other activity's early start (ES) and early
   finish (EF).
-- Choose the columns with the column chooser. Every date is its own column, as in P6: ES, EF, LS
+- Choose the columns with the column chooser. Every date is its own column, as in an XER file: ES, EF, LS
   and LF (early and late), AS and AF (actual start and finish, blank until the activity starts or
   finishes), and RES, REF, RLS and RLF (remaining early and late dates, shown only for activities
   that have started and are not finished). Point at a title for the full name.

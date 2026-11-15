@@ -1,7 +1,7 @@
 # Creating programmes
 
 Make a new programme in a project, blank or from another programme used as a template, ready to
-build in the [Plan tab](Plan-Tab) and to export to P6. Creating needs a plan that allows editing
+build in the [Plan tab](Plan-Tab) and to export to XER. Creating needs a plan that allows editing
 (the trial does; the free plan does not, see [Plans and licences](Plans-and-Licences)); otherwise
 the command is greyed with the reason.
 
@@ -37,19 +37,19 @@ for Victoria, Singapore and Japan, 2028 for England and Wales); add later years 
 them against your project's requirements.
 
 1. **Identity**: the **Project ID** (at most 20 characters: letters, digits, `-`, `_` and `.`; it
-   is P6's Project ID and the code of the root WBS node) and the **programme title** (the root WBS
-   node's name). Next stays off until both pass; each field says why P6 needs it.
+   is the XER Project ID and the code of the root WBS node) and the **programme title** (the root WBS
+   node's name). Next stays off until both pass; each field says why an XER file needs it.
 2. **Dates**: planned start, data date (not before the planned start), and an optional must
    finish by.
 3. **Calendars**: the default calendar, from the templates or copied.
 4. **Codes and fields**: starter code sets you can tick (Zone, Trade, Phase, Responsibility), with
    editable values.
 5. **Scheduling**: activity ID prefix and increment, currency and its **number format** (1,234.56
-   or 1.234,56; P6's default is 1,234.56; yen are written with no decimals), an optional
+   or 1.234,56; the XER default is 1,234.56; yen are written with no decimals), an optional
    **starter WBS** typed as an outline (indent with two spaces), and **Add starter activities**
    (a start milestone, one task under each lowest starter node and a finish milestone, linked in
    order). The review shows them.
-6. **Review**: what will be made, and **Export readiness**: the checks a P6 import needs (one root
+6. **Review**: what will be made, and **Export readiness**: the checks an XER import needs (one root
    WBS node, codes unique among siblings, no code over 40 characters, calendars with working
    hours, and so on). Required checks must pass before **Create**.
 
@@ -60,9 +60,9 @@ project's but different hours, ProphOS asks how to reconcile them first; the win
 was while you answer, and **Cancel** adds nothing. Once the programme is in, it opens in the
 **Plan** tab, where its [WBS is built](WBS-Editing) and activities added.
 
-## Export to P6
+## Export to XER
 
 Save the new programme as an XER from **Integrate › Save as XER**. It has one root WBS node coded
 as the Project ID, every activity is under a WBS node, and the currency and its number format are
 the ones chosen (change them later in **Setup › Programme details**). See
-[P6 import and export](P6-Import-and-Export).
+[XER import and export](XER-Import-and-Export).

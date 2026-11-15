@@ -51,12 +51,12 @@ you to type your email before it goes ahead. See
   and the last lines of the log, with names, emails and paths removed) before it goes. The same
   optional tick box adds the workspace, project and programme names; it is off by default.
 
-## P6 compliance
+## XER compliance
 
-**P6 compliance** opens a tab comparing ProphOS's dates with the dates P6 stored in the file:
+**XER compliance** opens a tab comparing ProphOS's dates with the dates stored in the XER file:
 how many activities agree on all four dates, the root causes of any differences, every
-difference, **trace to root**, and the P6 date columns. Close it with its **Close** button.
+difference, **trace to root**, and the stored date columns. Close it with its **Close** button.
 
-This is the only place ProphOS shows P6's stored dates.
+This is the only place ProphOS shows the dates stored in the XER file.
 
-![P6 compliance, comparing ProphOS's dates with P6's](images/administer-p6-compliance.png)
+![XER compliance, comparing ProphOS's dates with the stored dates](images/administer-xer-compliance.png)

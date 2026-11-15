@@ -5,7 +5,7 @@ For anyone deciding whether to allow ProphOS, and how to deploy it.
 ## What ProphOS is
 
 A Windows desktop app for construction planners, made by OVERSITE PTE. LTD., Singapore. It opens
-Primavera P6 XER files and schedules them with its own engine. It is built with Electron.
+XER files and schedules them with its own engine. It is built with Electron.
 
 - **No telemetry**: no usage data or analytics.
 - Installs no service, driver, scheduled task or browser extension, and does not start with

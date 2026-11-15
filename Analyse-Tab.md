@@ -29,7 +29,7 @@ one above the other, so the tab fits a 1366 x 768 window at 100%; their tooltips
 
 ![Float paths, grouped](images/analyse-float-paths.png)
 
-**Float paths…** works out P6's multiple float paths:
+**Float paths…** works out multiple float paths:
 
 - ending at the selected activity, or the project finish;
 - ranked by **total float** or by **free float** (the driving logic);

@@ -40,9 +40,8 @@ own colour, with a legend on screen and in print.
 **Control › Baselines › Versions…** lists the programme's kept versions: keep one now, compare two,
 or revert. Keep a version at every update: [Insights](Insights-Tab) learns from them.
 
-## Baselines and P6
+## Baselines and XER files
 
 - An XER with several projects opens on an import screen that tells main programmes from
   baselines. You confirm each role.
-- **Save as XER…** can include one baseline, as a separate project, for you to make a baseline in
-  P6. See [P6 import and export](P6-Import-and-Export).
+- **Save as XER…** can include one baseline, as a separate project, for you to make a baseline. See [XER import and export](XER-Import-and-Export).

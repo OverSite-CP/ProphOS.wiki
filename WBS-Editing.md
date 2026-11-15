@@ -28,14 +28,14 @@ A new node shows in the grid at once, marked **(empty)** until it has activities
 
 - A programme made in ProphOS has **one root node** coded as the Project ID, and each node's code
   is its parent's code, a dot and a segment (`PRJ.2.1`). A segment is 1 to 20 letters, digits, `-`
-  or `_`; a whole code is at most 40 characters. P6 holds only the segment (its WBS short name)
+  or `_`; a whole code is at most 40 characters. An XER file holds only the segment (its WBS short name)
   and shows the path.
 - **Renaming** changes what you type and nothing else: nodes beneath whose codes start with this
   one's take the new code as their prefix, so their segments stay.
 - **Moving** a node (Indent, Outdent, drag, Move to WBS…) rewrites only the parent part of codes
   that follow the pattern; a segment already used by the new siblings takes the next free one.
-- **Programmes read from P6** often have codes that do not follow the pattern (`PC-DES` under
-  `PC`), because P6 stores each node's own short name. ProphOS keeps such a code as it is when the
+- **Programmes read from XER files** often have codes that do not follow the pattern (`PC-DES` under
+  `PC`), because the XER file stores each node's own short name. ProphOS keeps such a code as it is when the
   node is moved or its parent renamed, and says so in a note; renaming it edits the whole code.
   Saved back as an XER, every node keeps the short name it was read with.
 - Nothing may sit beside the root, and the root cannot be moved. **Up** and **Down** reorder

@@ -50,7 +50,7 @@ Acts on the project of the programme on screen.
 
 - **Programme details**: name, currency and number format (1,234.56 or 1.234,56), dates (planned
   start, must finish by, data date), defaults for new activities (type, calendar, ID prefix, suffix
-  and increment), and P6's **schedule options**.
+  and increment), and the XER **schedule options**.
 - **Calendars**: add, rename and remove calendars; working week, hours per day, week, month and
   year, and exceptions (holidays and part days). Editing a calendar marks the programme for
   rescheduling.
@@ -59,7 +59,7 @@ Acts on the project of the programme on screen.
 
 ## Schedule options
 
-Kept in P6's words, so they mean what they mean in P6:
+Kept in the XER file's words, so they mean what they mean there:
 
 - When scheduling progressed activities use: **Retained Logic**, **Progress Override** or
   **Actual Dates**.

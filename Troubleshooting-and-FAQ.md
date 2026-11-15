@@ -27,9 +27,9 @@ account › Refresh access**, or F5).
 
 ## Opening and scheduling
 
-**My P6 XML or Microsoft Project file will not open.** Only XER is read today.
+**My XML or Microsoft Project file will not open.** Only XER is read today.
 
-**ProphOS's dates differ from P6's.** Open **Administer › P6 compliance** to see every difference
+**ProphOS's dates differ from the stored dates.** Open **Administer › XER compliance** to see every difference
 and trace each to its root. Check [Known limitations](Known-Limitations): for example, resource
 calendars do not drive dates yet.
 
@@ -72,6 +72,6 @@ example is best.
 
 ## Questions
 
-- **Does ProphOS need P6?** No. It reads and writes XER files itself.
+- **Does ProphOS need any other scheduling software?** No. It reads and writes XER files itself.
 - **Does ProphOS upload my programmes?** No. See [Privacy and data](Privacy-and-Data).
 - **Can I use it on a Mac?** Not yet.

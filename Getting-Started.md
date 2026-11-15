@@ -47,7 +47,7 @@ The **Navigator**, on the left, shows this tree. Choose a programme there to ope
 programmes share its calendars, codes and resources. More in
 [Workspaces and projects](Workspaces-and-Projects).
 
-## 4. Open a P6 programme
+## 4. Open an XER programme
 
 ![Import: choosing the project](images/getting-started-import.png)
 
@@ -57,7 +57,7 @@ programmes share its calendars, codes and resources. More in
    baseline of one. Check the roles and confirm.
 4. ProphOS schedules it and shows the table and Gantt chart.
 
-See [P6 import and export](P6-Import-and-Export).
+See [XER import and export](XER-Import-and-Export).
 
 ## 5. Sign in and the launch trial
 

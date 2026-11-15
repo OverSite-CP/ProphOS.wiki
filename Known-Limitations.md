@@ -7,30 +7,30 @@ you than leave you to find out.
 
 | What | What ProphOS does instead | How you would notice |
 |:--|:--|:--|
-| Resource calendars driving dates | Resource-dependent activities schedule on their own calendar | Dates differ from P6 where assigned resources have their own calendars |
-| Float across calendars | Float is worked out on each activity's own calendar | Total float differs from P6 where a driving path crosses calendars |
+| Resource calendars driving dates | Resource-dependent activities schedule on their own calendar | Dates differ from the stored dates where assigned resources have their own calendars |
+| Float across calendars | Float is worked out on each activity's own calendar | Total float differs from the stored float where a driving path crosses calendars |
 | Resource levelling | Not done; over-allocation is not detected | Levelling delays never appear |
 | Elapsed-duration activities | Treated as task dependent | The activity observes non-working time |
-| Expected finish | Ignored | P6's expected finish does not pull an activity in |
+| Expected finish | Ignored | The XER file's expected finish does not pull an activity in |
 | Longest path as the critical definition | Critical is total float at or below a threshold | Choose total float in the schedule options |
 | Monte Carlo risk analysis | Not available | — |
 | Float paths | Worked out for analysis only, never saved | A saved or exported file carries no float path values |
 
-## P6 files
+## XER files
 
 | What | What happens | How you would notice |
 |:--|:--|:--|
-| P6 XML, Microsoft Project, Asta | Not read yet | Only XER opens |
-| The project's scheduling options on export | Not written; P6's defaults apply | After importing into P6, the project's scheduling options are P6's defaults |
-| Resource curves and units of measure | Read and used, not written back | After a round trip, assignments are linear and resources have no unit of measure in P6 |
+| Other XML formats, Microsoft Project, Asta | Not read yet | Only XER opens |
+| The project's scheduling options on export | Not written; defaults apply | After importing the file, the project's scheduling options are the defaults |
+| Resource curves and units of measure | Read and used, not written back | After a round trip, assignments are linear and resources have no unit of measure |
 | A double quote in a name | Doubled on each round trip | `Pour "level 2"` comes back as `Pour ""level 2""` |
-| An in-progress activity with no remaining duration | Written with its whole original duration | P6 shows the full duration remaining |
-| Leveling priorities | Written as P6's default | A project's own priorities return as the default |
+| An in-progress activity with no remaining duration | Written with its whole original duration | The full duration shows as remaining |
+| Leveling priorities | Written as the default | A project's own priorities return as the default |
 | Rates 2 to 5, expense quantities and unit prices, role-only assignments, code value hierarchy, user fields on anything but activities | Dropped on import (role-only assignments and indicator fields are warned) | Those come back empty after a round trip |
-| Fields P6 cannot hold | Cost per use dropped; yes/no user fields written as 0/1; code types written at project scope | Seen after a round trip of a programme edited in ProphOS |
-| A programme made with Create programme | Its export readiness list is ProphOS's reading of what P6 needs, not P6's answer | An XER of a created programme could still be refused by P6 for a rule we have not met; tell us the message |
-| A baseline in an exported XER | Written as a separate project; P6 does not link it by itself | Make it a baseline in P6 by hand (see [P6 import and export](P6-Import-and-Export)) |
-| WBS codes from P6 that do not follow "parent code, dot, segment" | Kept as they are when a node is moved or its parent renamed, and written back with the same short names; a short name already used by the new siblings becomes `X-2` | A note after the move; a short name that starts with its parent's and a dot (`PC.X` under `PC`) comes back as `X` |
+| Fields an XER file cannot hold | Cost per use dropped; yes/no user fields written as 0/1; code types written at project scope | Seen after a round trip of a programme edited in ProphOS |
+| A programme made with Create programme | Its export readiness list is ProphOS's reading of what an XER file needs, not a check by another tool | An XER of a created programme could still be refused on import for a rule we have not met; tell us the message |
+| A baseline in an exported XER | Written as a separate project; The XER does not link it by itself | Make it a baseline by hand (see [XER import and export](XER-Import-and-Export)) |
+| WBS codes from XER files that do not follow "parent code, dot, segment" | Kept as they are when a node is moved or its parent renamed, and written back with the same short names; a short name already used by the new siblings becomes `X-2` | A note after the move; a short name that starts with its parent's and a dot (`PC.X` under `PC`) comes back as `X` |
 
 ## Costs and resources
 

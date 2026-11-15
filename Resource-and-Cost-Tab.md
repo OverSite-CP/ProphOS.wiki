@@ -24,11 +24,11 @@ and remove them.
 
 ## What ProphOS does with them
 
-- Costs are kept as entered (or as P6 gave them). ProphOS does not recalculate a cost when units
+- Costs are kept as entered (or as the XER file gave them). ProphOS does not recalculate a cost when units
   or rates change.
 - Resources do not drive dates: activities schedule on their own calendar, and there is no
   resource levelling yet.
-- Dashboards spread assignments over time (by P6's resource curves where the XER has them) for
+- Dashboards spread assignments over time (by the XER file's resource curves where the XER has them) for
   S-curves, histograms and earned-value reporting.
 
 See [Known limitations](Known-Limitations).

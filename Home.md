@@ -1,6 +1,6 @@
 # ProphOS user guide
 
-ProphOS is a Windows app for construction planners. It opens Primavera P6 programmes (XER files),
+ProphOS is a Windows app for construction planners. It opens XER programmes,
 schedules them with its own engine, and lets you edit, analyse, compare and report on them, on
 your own PC.
 
@@ -23,7 +23,7 @@ your own PC.
 | [Layouts](Layouts-Tab) | Panels, bars, timescale, grouping, columns |
 | [Report](Report-Tab) | Print / PDF, dashboards, POAP, change report |
 | [Integrate](Integrate-Tab) | Workspaces, opening, importing, saving, XER export |
-| [Administer](Administer-Tab) | Accounts, updates, reports, P6 compliance, help |
+| [Administer](Administer-Tab) | Accounts, updates, reports, XER compliance, help |
 
 ## Topics
 
@@ -33,7 +33,7 @@ your own PC.
 - [Branches and Integrate](Branches-and-Integrate)
 - [Micro plans](Micro-Plans)
 - [Working together](Working-Together)
-- [P6 import and export](P6-Import-and-Export)
+- [XER import and export](XER-Import-and-Export)
 - [Schedule health](Schedule-Health)
 - [Keyboard shortcuts](Keyboard-Shortcuts)
 

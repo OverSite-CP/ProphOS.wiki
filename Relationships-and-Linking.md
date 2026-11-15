@@ -1,6 +1,6 @@
 # Relationships and linking
 
-ProphOS has P6's four relationship types: **finish-to-start (FS)**, **start-to-start (SS)**,
+ProphOS has the four relationship types: **finish-to-start (FS)**, **start-to-start (SS)**,
 **finish-to-finish (FF)** and **start-to-finish (SF)**, each with a lag (negative for a lead) on
 the relationship's lag calendar.
 

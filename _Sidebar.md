@@ -26,7 +26,7 @@
 - [Branches and Integrate](Branches-and-Integrate)
 - [Micro plans](Micro-Plans)
 - [Working together](Working-Together)
-- [P6 import and export](P6-Import-and-Export)
+- [XER import and export](XER-Import-and-Export)
 - [Schedule health](Schedule-Health)
 - [Keyboard shortcuts](Keyboard-Shortcuts)
 

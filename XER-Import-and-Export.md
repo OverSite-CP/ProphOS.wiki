@@ -1,6 +1,6 @@
-# P6 import and export
+# XER import and export
 
-ProphOS reads and writes Primavera P6 **XER** files itself. Nothing else (no Java, no P6) needs to
+ProphOS reads and writes **XER** files itself. Nothing else (no Java, no other software) needs to
 be installed.
 
 ## Open an XER
@@ -12,14 +12,14 @@ be installed.
   [Clean on import](#clean-on-import)).
 
 ProphOS schedules the programme on opening with the scheduling options the file records, so you see
-its dates worked out by ProphOS. **Administer › P6 compliance** compares them with the dates P6
+its dates worked out by ProphOS. **Administer › XER compliance** compares them with the dates
 stored.
 
 ### What is read
 
 Activities, WBS, calendars (with exceptions), relationships and lags, constraints, progress,
 the project's scheduling options, resources and rates, assignments, expenses, activity codes,
-activity user fields, P6 resource curves and units of measure, and the programme's currency with
+activity user fields, XER resource curves and units of measure, and the programme's currency with
 its **number format** (the decimal and digit grouping symbols of the file's currency table).
 
 ## An XER in a zip
@@ -32,7 +32,7 @@ ignored. An XER of several projects then goes on to the import screen below.
 
 ## A file with several projects
 
-![An XER with a programme and its baseline](images/p6-multi-project-import.png)
+![An XER with a programme and its baseline](images/xer-multi-project-import.png)
 
 When an XER holds more than one project, an import screen lists them and suggests a role for each:
 
@@ -40,7 +40,7 @@ When an XER holds more than one project, an import screen lists them and suggest
 - **Baseline of** a main programme: attached to that programme as a baseline (matched by Activity
   ID).
 
-Each suggestion says why ("Found: P6 links it", "Found: saved by ProphOS", "Suggested: check it").
+Each suggestion says why ("Found: the file links it", "Found: saved by ProphOS", "Suggested: check it").
 Change any role, then confirm. At least one must be a main programme. The screen also has a
 **Clean on import** tick box (off unless you tick it).
 
@@ -65,15 +65,15 @@ External dates (the early start and late finish a link to another project brings
 preset; ticking **External dates** clears them, which can move dates, and the preview then says
 which activities move.
 
-![Clean on import, with the No costs preset](images/p6-clean-on-import.png)
+![Clean on import, with the No costs preset](images/xer-clean-on-import.png)
 
 The XER file itself is never changed. **File findings** records what was cleaned; to have
-everything back, open the file again the usual way. P6 notebook text is never imported by ProphOS,
+everything back, open the file again the usual way. Notebook text is never imported by ProphOS,
 so it is shown as left out.
 
 ## Save as XER
 
-![Save as XER with Include a baseline](images/p6-save-as-xer.png)
+![Save as XER with Include a baseline](images/xer-save-as-xer.png)
 
 **Integrate › Files › Save as XER…** writes the programme into the project's `Exports` folder.
 Schedule (F9) first: an unscheduled programme is refused.
@@ -83,10 +83,10 @@ assignments, expenses, activity codes and user fields, and a user field **OSGUID
 activity, so ProphOS can match the activities when the file comes back.
 
 The file's currency is the programme's (US dollars when it has none), written with its number
-format: **1,234.56** (a period for decimals, a comma between thousands; P6's own default and ours
+format: **1,234.56** (a period for decimals, a comma between thousands; the XER default and ours
 for every currency) or **1.234,56**. Choose it in **Setup › Programme details** or when you
 [create the programme](Creating-Programmes). A file you open keeps the format its currency table
-states, and writes it back the same. In P6 it shows under **Admin › Currencies**.
+states, and writes it back the same. It is written to the file's currency table.
 
 Before saving, a short window asks:
 
@@ -116,40 +116,38 @@ cleaned.**
 - **External dates**: kept by every preset, so the dates in the file match the ones you see.
   Tick it to clear the external early start and late finish dates; this can move dates, and the
   preview says which.
-- **Calendars written as project calendars**: off in every preset for now; P6 otherwise adds the
+- **Calendars written as project calendars**: off in every preset for now; otherwise the importing tool adds the
   file's calendars to its global calendars.
 
 The preview counts what goes (click a line for the names) and reschedules the cleaned copy:
 "Dates unchanged: n of n activities", or which activities would move. ProphOS remembers your last
 choice.
 
-![Save as XER with Clean on export](images/p6-clean-on-export.png)
+![Save as XER with Clean on export](images/xer-clean-on-export.png)
 
-### Making the included baseline a baseline in P6
+### Making the included baseline a baseline
 
-P6 does not link a baseline from an XER by itself. After importing both projects into P6:
+An XER does not link a baseline by itself. After importing both projects into your scheduling tool:
 
 1. Open the programme's project.
-2. **Project › Maintain Baselines › Add › Convert another project to a baseline of the current
-   project**, and choose the `-BL1` project.
-3. **Project › Assign Baselines** to make it the project baseline.
+2. Convert the `-BL1` project to a baseline of the current project.
+3. Assign it as the project baseline.
 
 A ProphOS baseline is dates only, so the baseline project carries each activity's baseline start
 and finish, with no logic, progress or resources.
 
-## Into P6
+## Using the saved file
 
-In P6: **File › Import › Primavera PM (XER) › Project**, choose the file, then create a new project
-or update an existing one.
+Import the XER file into your scheduling tool, then create a new project or update an existing one.
 
 ## What does not survive a round trip
 
-Some things P6 or ProphOS cannot hold change or drop. See
-[Known limitations](Known-Limitations#p6-files). In short: the project's own scheduling options
-are not written (P6's defaults apply); resource curves and units of measure are read but not
+Some things an XER file or ProphOS cannot hold change or drop. See
+[Known limitations](Known-Limitations#xer-files). In short: the project's own scheduling options
+are not written (defaults apply); resource curves and units of measure are read but not
 written; a double quote in a name is doubled each round trip.
 
 ## Other formats
 
-P6 XML, Microsoft Project and Asta files are not read yet. Export is to XER, PDF, Excel,
+Other XML formats, Microsoft Project and Asta files are not read yet. Export is to XER, PDF, Excel,
 PowerPoint and PNG (from the reports).

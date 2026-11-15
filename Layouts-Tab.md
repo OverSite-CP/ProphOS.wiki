@@ -50,7 +50,7 @@ fold stays so through edits, rescheduling and layout changes.
 
 ## Columns
 
-The column set under **View** picks a ready-made set. **Columns…** chooses the table's columns and their order, grouped as P6 groups them: general,
+The column set under **View** picks a ready-made set. **Columns…** chooses the table's columns and their order, grouped as XER files group them: general,
 durations, dates, float, constraints, codes and user fields, resources and costs, relationships,
 comments. Right-click a column title for quick column commands.
 
