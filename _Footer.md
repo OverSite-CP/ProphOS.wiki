@@ -1,0 +1,1 @@
+ProphOS user guide · © OVERSITE PTE. LTD. · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Support](mailto:support@oversitecp.com) · [Privacy](https://oversitecp.com/#prophos/privacy) · [Terms](https://oversitecp.com/#prophos/terms) · [Report an issue](../issues/new/choose)
