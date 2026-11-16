@@ -27,7 +27,7 @@ says why.
 - The Gantt chart draws bars by type, critical work in red, progress, baseline bars, relationship
   lines, non-working time and the data date line.
 - The table and chart scroll sideways on their own scroll bars; Shift+wheel scrolls sideways too.
-- **Search** above the table: Ctrl+F to jump to it, F3 for the next match.
+- **Search** at the top right: Ctrl+F to jump to it; Enter (or F3) for the next match, Shift+Enter (or Shift+F3) for the one before, Escape to clear it. A match inside a folded WBS node is shown, the node opened.
 
 ## Details panel
 

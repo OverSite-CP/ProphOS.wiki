@@ -15,7 +15,9 @@ what they always do there.
 | Ctrl+Z | Undo |
 | Ctrl+Y or Ctrl+Shift+Z | Redo |
 | Ctrl+F | Go to the search box |
-| F3 | Next search match |
+| F3 or Enter (in the search box) | Next search match |
+| Shift+F3 or Shift+Enter (in the search box) | Previous search match |
+| Escape (in the search box) | Clear the search; again, leave the box |
 | Escape | Close a dialog or menu; cancel an edit |
 
 ## Activity table and Gantt chart
@@ -34,7 +36,27 @@ what they always do there.
 | Shift+click a column title | Add a further sort key |
 | Double-click a column edge | Fit the column |
 | Shift+wheel | Scroll sideways |
+| Wheel over the timescale's dates | Zoom the timescale in (up) or out (down) |
+| Ctrl+wheel over the bars | Zoom the timescale |
 | Enter or Tab | Finish editing a cell |
+
+### Expand and collapse the WBS
+
+These work with the table or the Gantt chart in front, and not while you are typing in a box or
+editing a cell. They act on every selected WBS node. The right-click menu on a WBS row (and on an
+activity) offers the same, with the keys shown beside each item.
+
+| Keys | What it does |
+|:--|:--|
+| Numpad + or Alt+Shift+Right | Expand the selected WBS node |
+| Numpad − or Alt+Shift+Left | Collapse the selected WBS node; on an activity, collapse the WBS node it is in and select that node |
+| Shift+Numpad + | Expand the selected node and everything beneath it |
+| Shift+Numpad − | Collapse the selected node and everything beneath it |
+| Ctrl+Numpad + or Ctrl+Shift+Down | Expand all |
+| Ctrl+Numpad − or Ctrl+Shift+Up | Collapse all (to level 1) |
+
+The Outline box on the Layouts tab follows: it shows Level 1 after Collapse all, Expand all after
+Expand all, and Custom once you have folded nodes one at a time.
 
 ## Activity panel tables
 

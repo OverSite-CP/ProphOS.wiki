@@ -95,6 +95,8 @@ Before saving, a short window asks:
 - **Include micro plan durations in use (not embedded)**, when any are in use: written as if
   embedded, for this export only.
 - **Clean on export** (below).
+- **XER version** (20.12 by default; also 23.12, 22.12, 21.12, 19.12, 18.8, 17.12, 16.2, 15.2
+  and 8.4): the version written in the file's header, below.
 
 ### Clean on export
 
@@ -124,6 +126,13 @@ The preview counts what goes (click a line for the names) and reschedules the cl
 choice.
 
 ![Save as XER with Clean on export](images/xer-clean-on-export.png)
+
+### XER version
+
+**XER version** sets the version written in the file's header, for a scheduling tool that
+checks it. It changes only the header: the file's tables and fields are the same whichever you
+choose, and an older version may ignore fields it does not know. ProphOS remembers your last
+choice on this PC. It has been tested by import into one version (23.12).
 
 ### Making the included baseline a baseline
 
