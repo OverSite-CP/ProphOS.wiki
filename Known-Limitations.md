@@ -21,6 +21,7 @@ you than leave you to find out.
 | What | What happens | How you would notice |
 |:--|:--|:--|
 | Other XML formats, Microsoft Project, Asta | Not read yet | Only XER opens |
+| Save as XML | One project per file, no baselines | Save a baseline as its own file |
 | The project's scheduling options on export | Not written; defaults apply | After importing the file, the project's scheduling options are the defaults |
 | Resource curves and units of measure | Read and used, not written back | After a round trip, assignments are linear and resources have no unit of measure |
 | A double quote in a name | Doubled on each round trip | `Pour "level 2"` comes back as `Pour ""level 2""` |

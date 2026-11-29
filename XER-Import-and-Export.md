@@ -156,7 +156,22 @@ Some things an XER file or ProphOS cannot hold change or drop. See
 are not written (defaults apply); resource curves and units of measure are read but not
 written; a double quote in a name is doubled each round trip.
 
+## Save as XML
+
+**Integrate › Save as XML…** (1.0.3, editors) writes the programme as an XML schedule file: one
+project, with ProphOS's scheduled dates, for tools that import XML rather than XER.
+
+1. Reschedule (F9) first. ProphOS then checks the programme for what an import would refuse:
+   blank or repeated activity IDs, IDs or names that are too long, blank codes, user fields with no
+   title, unnamed calendars, characters the file cannot carry, and more.
+2. Each finding has a fix, ticked by default. The fixes are made on a copy, never on your
+   programme, and the dialog shows what would remain and that no date has moved.
+3. Choose the XML version for the file's header, approve, and save.
+
+Baselines are not written to the XML file. To take one across, open it as a programme and save it
+on its own.
+
 ## Other formats
 
-Other XML formats, Microsoft Project and Asta files are not read yet. Export is to XER, PDF, Excel,
+XML, Microsoft Project and Asta files are not read yet. Export is to XER, XML, PDF, Excel,
 PowerPoint and PNG (from the reports).
